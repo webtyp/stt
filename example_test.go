@@ -3,6 +3,7 @@ package stt_test
 import (
 	"testing"
 
+	stdfmt "fmt"
 	"webtyp.com/audio"
 	"webtyp.com/context"
 	"webtyp.com/fmt"
@@ -82,10 +83,10 @@ func Example_dictation() {
 
 	res, err := tr.Transcribe(ctx, speech)
 	if err != nil {
-		fmt.Printf("error: %v\n", err)
+		stdfmt.Printf("error: %v\n", err)
 		return
 	}
-	fmt.Println(res.Text)
+	stdfmt.Println(res.Text)
 	// Output:
 	// reserva una hora
 }
